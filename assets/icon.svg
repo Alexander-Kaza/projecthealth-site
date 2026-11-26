@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Project Health">
+  <defs>
+    <linearGradient id="ph-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4ADE80"/>
+      <stop offset="0.55" stop-color="#22C55E"/>
+      <stop offset="1" stop-color="#0EA5A0"/>
+    </linearGradient>
+    <radialGradient id="ph-glow" cx="0.28" cy="0.22" r="0.6">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="228" fill="url(#ph-bg)"/>
+  <rect width="1024" height="1024" rx="228" fill="url(#ph-glow)"/>
+  <!-- AutoCal ring: the day filling up -->
+  <path d="M512 182 A330 330 0 1 1 201.9 399.1" fill="none" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="46" stroke-linecap="round"/>
+  <!-- Heart -->
+  <path d="M512 698 C344 593 302 488 365 412.4 C428 341 512 383 512 446 C512 383 596 341 659 412.4 C722 488 680 593 512 698 Z" fill="#FFFFFF"/>
+  <!-- Check: a care task done -->
+  <path d="M440.6 521.6 L495.2 572 L587.6 471.2" fill="none" stroke="#16A34A" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
